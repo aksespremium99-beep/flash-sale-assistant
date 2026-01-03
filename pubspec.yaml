@@ -1,0 +1,14 @@
+name: flash_sale_assistant
+description: Flash Sale Assistant
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.2.1
+
+flutter:
+  uses-material-design: true
